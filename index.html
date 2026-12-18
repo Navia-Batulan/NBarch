@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FORMA Interior Design Studio — Thoughtful spaces, meaningful living.">
+    <title>NAVIA-BATULAN-ACHITECTS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#home" class="logo">NAVIA-BATULAN-ARCHITECTS<span>.</span></a>
+
+
+        <label for="menu-toggle" class="menu-icon" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#contact" class="nav-contact">Contact Us ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content reveal">
+                <p class="eyebrow">INTERIOR DESIGN STUDIO · EST. 2024</p>
+
+                <h1>
+                    Spaces that<br>
+                    feel like <em>home.</em>
+                </h1>
+
+                <p class="hero-description">
+                    We create thoughtful interiors that balance beauty,
+                    function, and the feeling of belonging.
+                </p>
+
+                <a href="#projects" class="primary-btn">
+                    Explore our work <span>↗</span>
+                </a>
+
+                <div class="hero-note">
+                    <span class="note-line"></span>
+                    <span>DESIGNED WITH INTENTION. MADE TO BE LIVED IN.</span>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+
+                <div class="slider">
+                    <img src="21f4fd36-3271-4239-bf2d-32c3fe40c424.jpg" class="slide active" alt="Interior 1">
+                    <img src="45b86e8e-5e67-4525-8fc0-201e2bcddda3.jpg" class="slide" alt="Interior 2">
+                    <img src="57c5c6b1-fb1c-40a7-9796-083997751ff9.jpg" class="slide" alt="Interior 3">
+                    <img src="aaf11bdf-b907-413e-a13f-58cc098136f5.jpg" class="slide" alt="Interior 4">
+                </div>
+
+                <div class="image-label">
+                    <span class="slide-number">01 / 04</span>
+                    <span>THE ART OF LIVING</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="intro section-padding" id="about">
+
+            <div class="intro-top">
+                <p class="eyebrow">01 — WHO WE ARE</p>
+                <p class="intro-small">A CREATIVE APPROACH TO EVERYDAY LIVING</p>
+            </div>
+
+            <div class="intro-content reveal">
+
+                <h2>
+                    Good design is not just<br>
+                    what you <em>see.</em><br>
+                    It's what you <em>feel.</em>
+                </h2>
+
+                <div class="intro-text">
+                    <p>
+                        At NAVIA-BATULAN-ARCHITECTS, we believe every space tells a story.
+                        Our approach combines thoughtful details, natural
+                        materials, and timeless design to create interiors
+                        that reflect the people who live in them.
+                    </p>
+
+
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="featured section-padding" id="projects">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">02 — SELECTED WORK</p>
+                    <h2>Spaces we've <em>shaped.</em></h2>
+                </div>
+
+                <div class="project-actions">
+                    <a href="#contact" class="text-link">Start a project ↗</a>
+                    <div class="project-controls">
+                        <button id="projectPrev" aria-label="Previous project">←</button>
+                        <button id="projectNext" aria-label="Next project">→</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-slider" id="projectSlider">
+
+                <article class="project-card project-large reveal" tabindex="0" role="button"
+                    aria-label="View The Quiet Residence" data-index="0">
+
+                    <div class="project-image">
+                        <img src="edf808da-34bb-4f9d-bfb4-b70f5b8095d5 (1).jpg" alt="The Quiet Residence">
+                        <span class="project-number">01</span>
+                        <span class="project-view">↗</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>The Quiet Residence</h3>
+                            <p>Residential · Contemporary Minimalism</p>
+                        </div>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                </article>
+
+                <article class="project-card project-small reveal" tabindex="0" role="button"
+                    aria-label="View Casa Verde" data-index="1">
+
+                    <div class="project-image">
+                        <img src="57c5c6b1-fb1c-40a7-9796-083997751ff9.jpg" alt="Casa Verde">
+                        <span class="project-number">02</span>
+                        <span class="project-view">↗</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>Casa Verde</h3>
+                            <p>Residential · Organic Modern</p>
+                        </div>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                </article>
+
+                <article class="project-card project-small reveal" tabindex="0" role="button"
+                    aria-label="View Still House" data-index="2">
+
+                    <div class="project-image">
+                        <img src="45b86e8e-5e67-4525-8fc0-201e2bcddda3.jpg" alt="Still House">
+                        <span class="project-number">03</span>
+                        <span class="project-view">↗</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>Still House</h3>
+                            <p>Residential · Modern Elegance</p>
+                        </div>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                </article>
+
+                <article class="project-card project-large reveal" tabindex="0" role="button"
+                    aria-label="View Sunday Living" data-index="3">
+
+                    <div class="project-image">
+                        <img src="18b5fec3-9bc5-426d-868d-beec5a34503b.jpg" alt="Sunday Living">
+                        <span class="project-number">04</span>
+                        <span class="project-view">↗</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>Sunday Living</h3>
+                            <p>Commercial · Modern Lifestyle</p>
+                        </div>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="project-counter">
+                <span>EXPLORE OUR PROJECTS</span>
+                <span id="projectCounter">01 — 04</span>
+            </div>
+
+        </section>
+
+        <!-- PROJECT PREVIEW -->
+        <div class="project-modal" id="projectModal" aria-hidden="true">
+
+            <div class="project-modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+                <button class="modal-close" id="modalClose" aria-label="Close preview">&times;</button>
+
+                <div class="modal-image-wrap">
+                    <img id="modalImage" src="" alt="">
+                </div>
+
+                <div class="modal-info">
+                    <p class="eyebrow">PROJECT SHOWCASE</p>
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalCategory"></p>
+                    <p id="modalDescription"></p>
+
+                    <div class="modal-controls">
+                        <button id="modalPrev">← Previous</button>
+                        <button id="modalNext">Next →</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- DESIGN PHILOSOPHY -->
+        <section class="statement">
+
+            <div class="statement-image">
+                <img src="7396d2c6-e70c-40b1-8314-e32fbbc19014 (1).jpg" alt="Beautifully composed interior details">
+            </div>
+
+            <div class="statement-content reveal">
+
+                <p class="eyebrow">03 — OUR DESIGN PHILOSOPHY</p>
+
+                <h2>
+                    Less noise.<br>
+                    More <em>meaning.</em>
+                </h2>
+
+                <p>
+                    We believe in spaces that breathe, materials that
+                    age beautifully, and details that make a difference.
+                    Because the best interiors are never just about
+                    appearances.
+                </p>
+
+                <a href="#services" class="light-btn">Our approach ↗</a>
+
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services section-padding" id="services">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">04 — WHAT WE DO</p>
+                    <h2>Designed around <em>you.</em></h2>
+                </div>
+
+                <p class="heading-description">
+                    From the first sketch to the final detail,
+                    we make every step intentional.
+                </p>
+            </div>
+
+            <div class="service-list">
+
+                <div class="service-item reveal">
+                    <span class="service-index">01</span>
+                    <div>
+                        <h3>Residential Design</h3>
+                        <p>Personalized homes that reflect your lifestyle and individuality.</p>
+                    </div>
+                    <span class="service-icon">↗</span>
+                </div>
+
+                <div class="service-item reveal">
+                    <span class="service-index">02</span>
+                    <div>
+                        <h3>Commercial Spaces</h3>
+                        <p>Thoughtful environments designed for connection and productivity.</p>
+                    </div>
+                    <span class="service-icon">↗</span>
+                </div>
+
+                <div class="service-item reveal">
+                    <span class="service-index">03</span>
+                    <div>
+                        <h3>Space Planning</h3>
+                        <p>Making the most of every corner through purposeful layouts.</p>
+                    </div>
+                    <span class="service-icon">↗</span>
+                </div>
+
+                <div class="service-item reveal">
+                    <span class="service-index">04</span>
+                    <div>
+                        <h3>Styling & Consultation</h3>
+                        <p>Finishing touches that bring harmony and character to your space.</p>
+                    </div>
+                    <span class="service-icon">↗</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+
+            <p class="eyebrow">05 — HAVE A PROJECT IN MIND?</p>
+
+            <h2>
+                Let's make room<br>
+                for <em>something beautiful.</em>
+            </h2>
+
+            <p>
+                Have an idea, a space, or a story to share?
+                We'd love to hear from you.
+            </p>
+
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+            <a href="#home" class="footer-logo">
+                NAVIA-BATULAN-ARCHITECTS<span>.</span>
+            </a>
+
+            <p>Thoughtful spaces. Meaningful living.</p>
+
+            <div class="social-links">
+
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=navia.batulanarch@gmail.com&su=Project%20Inquiry"
+                    target="_blank">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="https://www.instagram.com/naviabatulanarchitects?dmpr=Nzc5aTNoZWI5a3Ay" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/share/1ADwGCGncP/" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 NAVIA-BATULAN ARCHITECTS </span>
+            <span>ARCHITECTURE & DESIGN </span>
+
+
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+
+</html>
